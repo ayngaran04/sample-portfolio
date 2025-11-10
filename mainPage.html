@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ayngaran's Portfolio</title>
+    <!-- Bootstrap CSS - provides grid system, spacing utilities, flexbox utilities -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <!-- container: max-width responsive wrapper, d-flex: flexbox, justify-content-between: space items, align-items-center: vertical center -->
+        <div class="container d-flex justify-content-between align-items-center">
+            <nav>
+                <!-- d-flex: flexbox, gap-4: spacing between items, align-items-center: vertical align, list-unstyled: remove bullets -->
+                <ul class="d-flex gap-4 align-items-center list-unstyled mb-0">
+                    <li><a href="mainPage.html"><img src="Assest/flat-design-atheism-logo-template.png" alt="Logo" id="logo"></a></li>
+                    <li><a href="mainPage.html" class="active">Home</a></li>
+                    <li><a href="aboutPage.html">About</a></li>
+                    <li><a href="blogPage.html">Blog</a></li>
+                    <li><a href="contactPage.html">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- d-flex: flexbox, gap-3: spacing between social icons -->
+            <div class="social-links d-flex gap-3">
+                <a href="https://github.com/ayngaran04" target="_blank" aria-label="GitHub">
+                    <img src="Assest/icons8-github-50.png" alt="GitHub" id="github_logo">
+                </a>
+                <a href="https://www.linkedin.com/in/ayngara-sarma-95040a332" target="_blank" aria-label="LinkedIn">
+                    <img src="Assest/icons8-linkedin-48.png" alt="LinkedIn" id="linkedin_logo">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!--body content-->
+    <!-- container: responsive width, text-center: center align text, py-5: vertical padding -->
+    <div class="hero-section container text-center py-5">
+        <div class="hero-content">
+            <h1 class="display-1 fw-bold mb-3">Hi, I'm <span>Ayngaran</span></h1> <!-- display-1: large heading, fw-bold: bold, mb-3: margin bottom -->
+            <p class="tagline fs-4 mb-3">Computer Science Student | Software Developer | Tech Enthusiast</p> <!-- fs-4: font size 4, mb-3: margin bottom -->
+            <p class="hero-description fs-5 mb-4">Building innovative solutions with code, one project at a time</p> <!-- fs-5: font size 5, mb-4: margin bottom -->
+            <!-- d-flex: flexbox, gap-3: spacing, justify-content-center: center items, flex-wrap: wrap on small screens -->
+            <div class="cta-buttons d-flex gap-3 justify-content-center flex-wrap">
+                <a href="aboutPage.html" class="btn-primary">Learn More</a>
+                <a href="contactPage.html" class="btn-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- container: responsive width, row: Bootstrap grid row, g-4: gap between columns -->
+    <div class="container mb-5">
+        <div class="row g-4">
+            <!-- col-md-4: 4 columns on medium+, full width on mobile -->
+            <div class="col-md-4">
+                <div class="info-card text-center p-4"> <!-- text-center: center content, p-4: padding -->
+                    <div class="card-icon fs-1 mb-3">💻</div> <!-- fs-1: large font, mb-3: margin bottom -->
+                    <h3 class="mb-3">Web Development</h3>
+                    <p class="mb-0">Creating modern, responsive websites with clean code and intuitive user experiences</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card text-center p-4">
+                    <div class="card-icon fs-1 mb-3">🚀</div>
+                    <h3 class="mb-3">Full-Stack Skills</h3>
+                    <p class="mb-0">From backend APIs to frontend design, building complete solutions end-to-end</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="info-card text-center p-4">
+                    <div class="card-icon fs-1 mb-3">🔒</div>
+                    <h3 class="mb-3">Cybersecurity</h3>
+                    <p class="mb-0">Exploring secure coding practices and protecting applications from vulnerabilities</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- container: responsive width, text-center: center content, py-5: vertical padding -->
+    <div class="quick-links-section container text-center py-5">
+        <h2 class="mb-4">Explore More</h2> <!-- mb-4: margin bottom -->
+        <!-- d-flex: flexbox, gap-3: spacing, justify-content-center: center items, flex-wrap: wrap on small -->
+        <div class="quick-links d-flex gap-3 justify-content-center flex-wrap">
+            <a href="aboutPage.html" class="quick-link d-flex align-items-center gap-2"> <!-- d-flex: flexbox, align-items-center: vertical align, gap-2: spacing -->
+                <span class="link-icon">👤</span>
+                <span class="link-text">About Me</span>
+            </a>
+            <a href="blogPage.html" class="quick-link d-flex align-items-center gap-2">
+                <span class="link-icon">📝</span>
+                <span class="link-text">Tech Blog</span>
+            </a>
+            <a href="contactPage.html" class="quick-link d-flex align-items-center gap-2">
+                <span class="link-icon">✉️</span>
+                <span class="link-text">Contact</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

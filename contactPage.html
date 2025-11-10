@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Ayngaran's Portfolio</title>
+    <!-- Bootstrap CSS - provides grid system, spacing utilities, flexbox utilities -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="container d-flex justify-content-between align-items-center">  <!-- Bootstrap: responsive container, flexbox with space-between -->
+            <nav>
+                <ul class="list-unstyled d-flex gap-4 mb-0 align-items-center">  <!-- Bootstrap: removes bullets, flexbox with gap -->
+                    <li><a href="mainPage.html"><img src="Assest/flat-design-atheism-logo-template.png" alt="Logo" id="logo"></a></li>
+                    <li><a href="mainPage.html">Home</a></li>
+                    <li><a href="aboutPage.html">About</a></li>
+                    <li><a href="blogPage.html">Blog</a></li>
+                    <li><a href="contactPage.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="social-links d-flex gap-3 align-items-center">  <!-- Bootstrap: flexbox with gap -->
+                <a href="https://github.com/ayngaran04" target="_blank" aria-label="GitHub">
+                    <img src="Assest/icons8-github-50.png" alt="GitHub" id="github_logo">
+                </a>
+                <a href="https://www.linkedin.com/in/ayngara-sarma-95040a332" target="_blank" aria-label="LinkedIn">
+                    <img src="Assest/icons8-linkedin-48.png" alt="LinkedIn" id="linkedin_logo">
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <div class="hero-section text-center py-5">  <!-- Bootstrap: center alignment, padding top/bottom -->
+        <h1>Get In <span>Touch</span></h1>
+        <p class="hero-subtitle">Have a project in mind or just want to connect? Drop me a message!</p>
+    </div>
+
+    <div class="contact-container container my-5">  <!-- Bootstrap: responsive container, margin top/bottom -->
+        <div class="row g-4">  <!-- Bootstrap: row with gap between columns -->
+            <div class="col-lg-7 form-card p-4">  <!-- Bootstrap: 7 columns on large screens, padding -->
+                <h2 class="mb-4">Send a Message</h2>  <!-- Bootstrap: margin bottom -->
+                <form id="contactForm">
+                    <div class="mb-3">  <!-- Bootstrap: margin bottom for form spacing -->
+                        <label for="name" class="form-label">Your Name</label>  <!-- Bootstrap: form label styling -->
+                        <input type="text" id="name" name="name" class="form-control" placeholder="John Doe" required>  <!-- Bootstrap: styled input -->
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" id="email" name="email" class="form-control" placeholder="john@example.com" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="subject" class="form-label">Subject</label>
+                        <input type="text" id="subject" name="subject" class="form-control" placeholder="Project Collaboration" required>
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea id="message" name="message" rows="6" class="form-control" placeholder="Tell me about your project or idea..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn w-100">Send Message</button>  <!-- Bootstrap: full width button -->
+                </form>
+            </div>
+
+            <div class="col-lg-5 form-card newsletter p-4">  <!-- Bootstrap: 5 columns on large, padding -->
+                <h2 class="mb-3">Newsletter Signup</h2>
+                <p class="newsletter-text mb-4">Stay updated with the latest tech insights, tutorials, and projects!</p>
+                
+                <form id="newsletterForm">
+                    <div class="mb-3">
+                        <label for="newsletter-name" class="form-label">Your Name</label>
+                        <input type="text" id="newsletter-name" name="newsletter-name" class="form-control" placeholder="Your name" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="newsletter-email" class="form-label">Email Address</label>
+                        <input type="email" id="newsletter-email" name="newsletter-email" class="form-control" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="mb-4 form-check">  <!-- Bootstrap: checkbox styling -->
+                        <input type="checkbox" id="consent" name="consent" class="form-check-input" required>
+                        <label for="consent" class="form-check-label">I agree to receive newsletters and updates</label>
+                    </div>
+
+                    <button type="submit" class="submit-btn w-100">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
